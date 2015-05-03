@@ -25,7 +25,7 @@
     - usable also to allow server to send soon to be needed information (sort of prefetch, but initiated by server who knows better what needs prefetching)
 * reducing round trips: latency, mobile networks
 * client side support (chrome version?, firefox version?, ie?) mobile:(silk, android webkit, chrome version?, firefox?, opera?, ..?)
-* server side support (mod_spdy, nodejs, ..?), (google(youtube, maps, search, mail, ..?), twitter, facebook, ..?)
+* server side support (mod_spdy, nodejs, ..?), (google(youtube, maps, search, mail, analytics, ..?), twitter, facebook, wikimedia, reddit, , ..?)
 * tools (spdy indicator, spdy & quic intrinsics chrome)
 * spdy gateways/proxies, CDN support, security problems?, problems with existing non-spdy proxies?
     - advantage to even regular SPDY:
