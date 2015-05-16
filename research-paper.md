@@ -24,8 +24,8 @@
 * server push
     - usable also to allow server to send soon to be needed information (sort of prefetch, but initiated by server who knows better what needs prefetching)
 * reducing round trips: latency, mobile networks
-* client side support (chrome version?, firefox version?, ie?) mobile:(silk, android webkit, chrome version?, firefox?, opera?, ..?)
-* server side support (mod_spdy, nodejs, ..?), (google(youtube, maps, search, mail, analytics, ..?), twitter, facebook, wikimedia, reddit, , ..?)
+* client side support (ie 11, chrome 4; firefox 11, 13 std akt. ; opera 12.10 ; Safari 8) mobile:(ie 11 ; Safari 8 ; silk; android webkit 3; chrome 42; firefox 37; opera mobile 12.1; ..?)
+* server side support (mod_spdy, nodejs, nginx, ruby, python, jetty, go, erlang, ..?), (google(youtube, maps, search, mail, analytics, ..? - all ssl connections when clients support it), twitter, facebook, wikimedia, reddit, , ..?)
 * tools (spdy indicator, spdy & quic intrinsics chrome)
 * spdy gateways/proxies, CDN support, security problems?, problems with existing non-spdy proxies?
     - advantage to even regular SPDY:
